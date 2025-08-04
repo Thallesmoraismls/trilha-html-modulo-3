@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortobom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ortobom</h1>
+        <p>Sua loja de colchões preferida</p>
+    </header>
+
+    <nav>
+        <ol>
+            <li>
+                <a href="#colchao-mola">Colchão de Mola</a>
+            </li>
+            <li>
+                <a href="#colchao-espuma">Colchão de Espuma</a>
+            </li>
+            <li>
+                <a href="#colchao-acoplado">Colchão Acoplado</a>
+            </li>
+            <li>
+                <a href="#colchao-ortopedico">Colchão Ortopédico</a>
+            </li>
+        </ol>
+    </nav>
+
+    <main class="container">
+        <section class="product-list">
+            <article id="colchao-mola" class="product-card">
+                <img src="https://www.camainbox.com.br/media/catalog/product/cache/0a0c65509d6052414e566f979b0217be/1/-/1-colchao-queen-d33-preto.jpg" alt="Colchão de mola preto e branco" width="250">
+                <div class="product-info">
+                    <h3>Colchão de Mola</h3>
+                    <p>Um bom colchão de mola para suas noites de sono.</p>
+                    <p class="price"><strong>R$ 900,00</strong></p>
+                </div>
+            </article>
+
+            <article id="colchao-espuma" class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu7dN5zHwuiP0whlWnIm6TixqVldA7tITi8g&s" alt="Colchão de espuma branco" width="250">
+                <div class="product-info">
+                    <h3>Colchão de Espuma</h3>
+                    <p>Um bom colchão de espuma para suas noites de sono.</p>
+                    <p class="price"><strong>R$ 400,00</strong></p>
+                </div>
+            </article>
+
+            <article id="colchao-acoplado" class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMiaUw14oXrta6NpgQfuN-PEjh5uYz8yPjWQ&s" alt="Colchão acoplado com base" width="250">
+                <div class="product-info">
+                    <h3>Colchão Acoplado</h3>
+                    <p>Um bom colchão acoplado para suas noites de sono.</p>
+                    <p class="price"><strong>R$ 600,00</strong></p>
+                </div>
+            </article>
+
+            <article id="colchao-ortopedico" class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfhqq62vn2qzmVZ6TQjEqhUj10X0bTsKA0kw&s" alt="Colchão ortopédico branco com detalhes" width="250">
+                <div class="product-info">
+                    <h3>Colchão Ortopédico</h3>
+                    <p>Um bom colchão ortopédico para suas noites de sono.</p>
+                    <p class="price"><strong>R$ 1.000,00</strong></p>
+                </div>
+            </article>
+        </section>
+
+        <aside>
+            <fieldset>
+                <legend>Quero comprar</legend>
+                <form method="post" action="index.html">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <p>Colchão desejado:</p>
+                        <input type="radio" id="mola" name="colchao" value="mola"> <label for="mola">Colchão de mola</label><br>
+                        <input type="radio" id="espuma" name="colchao" value="espuma"> <label for="espuma">Colchão de espuma</label><br>
+                        <input type="radio" id="acoplado" name="colchao" value="acoplado"> <label for="acoplado">Colchão acoplado</label><br>
+                        <input type="radio" id="ortopedico" name="colchao" value="ortopedico"> <label for="ortopedico">Colchão ortopédico</label><br>
+                    </div>
+                    <div class="form-group">
+                        <label for="pagamento">Forma de pagamento</label>
+                        <select id="pagamento" name="pagamento">
+                            <option value="dinheiro">Dinheiro</option>
+                            <option value="debito">Débito</option>
+                            <option value="credito">Crédito</option>
+                            <option value="pix">PIX</option>
+                        </select>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="submit">Comprar</button>
+                        <button type="reset">Limpar</button>
+                    </div>
+                </form>
+            </fieldset>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Ortobom &reg; 2024 - By Thalles</p>
+    </footer>
+
+</body>
+
+</html>
